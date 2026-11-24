@@ -34,6 +34,7 @@ collections:
               - {name: phone, label: Phone (WhatsApp), widget: string}
               - {name: phone2, label: Phone 2, widget: string, required: false}
               - {name: telegram, label: Telegram username, widget: string, required: false}
+              - {name: instagram, label: Instagram username, widget: string, required: false}
               - {name: location, label: Location, widget: string}
               - {name: locationAr, label: Location (AR), widget: string, required: false}
               - {name: heroVideo, label: Main video (playlist or mp4), widget: string}

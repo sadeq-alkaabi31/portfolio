@@ -77,6 +77,34 @@
  ],
  "projects": [
   {
+   "id": "pr-parkview",
+   "title": "Park View",
+   "titleAr": "بارك فيو",
+   "client": "AMWAJ International",
+   "clientAr": "أمواج الدولية",
+   "cat": "presentations",
+   "orient": "h",
+   "note": "Project presentation film · 4:33",
+   "noteAr": "فيلم عرض المشروع · 4:33",
+   "video": "media/n-pr-parkview.mp4",
+   "poster": "media/th-pr-parkview.jpg",
+   "full": "media/long/pr-parkview/list.txt"
+  },
+  {
+   "id": "pr-amwaj-ar",
+   "title": "AMWAJ International · Arabic Edition",
+   "titleAr": "أمواج الدولية · النسخة العربية",
+   "client": "AMWAJ International",
+   "clientAr": "أمواج الدولية",
+   "cat": "presentations",
+   "orient": "h",
+   "note": "Corporate presentation film · 4:12",
+   "noteAr": "فيلم تعريفي بالشركة · 4:12",
+   "video": "media/n-pr-amwaj-ar.mp4",
+   "poster": "media/th-pr-amwaj-ar.jpg",
+   "full": "media/long/pr-amwaj-ar/list.txt"
+  },
+  {
    "id": "amwaj-film",
    "title": "Zayouna Gate",
    "titleAr": "بوابة زيونة",

@@ -967,6 +967,20 @@
    "clientAr": "بغداد بوليفارد"
   },
   {
+   "id": "parkview-event",
+   "title": "Park View Event",
+   "titleAr": "حفل بارك فيو",
+   "client": "AMWAJ International",
+   "clientAr": "أمواج الدولية",
+   "cat": "events",
+   "orient": "h",
+   "note": "Event film · Dec 2026 · 0:58",
+   "noteAr": "فيلم فعالية · كانون الأول 2026 · 0:58",
+   "video": "media/n-parkview-event.mp4",
+   "poster": "media/th-parkview-event.jpg",
+   "full": "media/long/parkview-event.mp4"
+  },
+  {
    "id": "t964",
    "title": "T964 at the Data Center Expo",
    "titleAr": "T964 في معرض مراكز البيانات",

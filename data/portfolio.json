@@ -872,7 +872,8 @@
    "poster": "media/th-renders.jpg",
    "featured": 5,
    "noteAr": "أنيميشن رندرات · كشف اللوكو",
-   "clientAr": "بغداد بوليفارد"
+   "clientAr": "بغداد بوليفارد",
+   "full": "media/long/f/renders.mp4"
   },
   {
    "id": "leaf",
@@ -886,7 +887,8 @@
    "poster": "media/th-leaf.jpg",
    "featured": 1,
    "noteAr": "فكرة بالذكاء الاصطناعي · ورقة وحدة تمر بكل المول",
-   "clientAr": "بغداد بوليفارد"
+   "clientAr": "بغداد بوليفارد",
+   "full": "media/long/f/leaf.mp4"
   },
   {
    "id": "retro",
@@ -900,7 +902,8 @@
    "poster": "media/th-retro.jpg",
    "featured": 2,
    "noteAr": "فكرة بالذكاء الاصطناعي · شخصية من الزمن الجميل بمحلات اليوم",
-   "clientAr": "بغداد بوليفارد"
+   "clientAr": "بغداد بوليفارد",
+   "full": "media/long/f/retro.mp4"
   },
   {
    "id": "neon",
@@ -914,7 +917,8 @@
    "poster": "media/th-neon.jpg",
    "featured": 3,
    "noteAr": "3D وذكاء اصطناعي · الخدمات كإشارات مرور",
-   "clientAr": "بغداد بوليفارد"
+   "clientAr": "بغداد بوليفارد",
+   "full": "media/long/f/neon.mp4"
   },
   {
    "id": "pov",
@@ -928,7 +932,8 @@
    "poster": "media/th-pov.jpg",
    "featured": 6,
    "noteAr": "جولة بعيون الزائر",
-   "clientAr": "بغداد بوليفارد"
+   "clientAr": "بغداد بوليفارد",
+   "full": "media/long/f/pov.mp4"
   },
   {
    "id": "madera",
@@ -942,7 +947,8 @@
    "poster": "media/th-madera.jpg",
    "featured": 7,
    "noteAr": "فيلم محل · كابشنات عربية شاعرية",
-   "clientAr": "ماديرا ديكور"
+   "clientAr": "ماديرا ديكور",
+   "full": "media/long/f/madera.mp4"
   },
   {
    "id": "led",
@@ -954,7 +960,8 @@
    "note": "Interview series · word-by-word captions",
    "video": "media/led.mp4",
    "poster": "media/th-led.jpg",
-   "noteAr": "سلسلة مقابلات · كابشن كلمة بكلمة"
+   "noteAr": "سلسلة مقابلات · كابشن كلمة بكلمة",
+   "full": "media/long/f/led.mp4"
   },
   {
    "id": "samah",
@@ -967,7 +974,8 @@
    "video": "media/samah.mp4",
    "poster": "media/th-samah.jpg",
    "noteAr": "فيلم منتج على خلفية بيضة",
-   "clientAr": "السماح"
+   "clientAr": "السماح",
+   "full": "media/long/f/samah.mp4"
   },
   {
    "id": "sleep",
@@ -979,7 +987,8 @@
    "note": "Presenter showroom ad",
    "video": "media/sleep.mp4",
    "poster": "media/th-sleep.jpg",
-   "noteAr": "إعلان بمقدّم داخل المعرض"
+   "noteAr": "إعلان بمقدّم داخل المعرض",
+   "full": "media/long/f/sleep.mp4"
   },
   {
    "id": "food",
@@ -992,7 +1001,8 @@
    "video": "media/food.mp4",
    "poster": "media/th-food.jpg",
    "noteAr": "ريل أكل ولافتات براندات",
-   "clientAr": "بغداد بوليفارد"
+   "clientAr": "بغداد بوليفارد",
+   "full": "media/long/f/food.mp4"
   },
   {
    "id": "parkview-event",
@@ -1019,7 +1029,8 @@
    "video": "media/t964.mp4",
    "poster": "media/th-t964.jpg",
    "featured": 4,
-   "noteAr": "فيلم فعالية · جناح Uptime Institute"
+   "noteAr": "فيلم فعالية · جناح Uptime Institute",
+   "full": "media/long/f/t964.mp4"
   },
   {
    "id": "chef",
@@ -1031,7 +1042,8 @@
    "note": "Event coverage · press, kitchen, plating",
    "video": "media/chef.mp4",
    "poster": "media/th-chef.jpg",
-   "noteAr": "تغطية فعالية · مؤتمر، مطبخ، تقديم"
+   "noteAr": "تغطية فعالية · مؤتمر، مطبخ، تقديم",
+   "full": "media/long/f/chef.mp4"
   },
   {
    "id": "naqala",
@@ -1045,7 +1057,8 @@
    "poster": "media/th-naqala.jpg",
    "featured": 8,
    "noteAr": "جولة محل · معرض سامسونك",
-   "clientAr": "النقالة"
+   "clientAr": "النقالة",
+   "full": "media/long/f/naqala.mp4"
   },
   {
    "id": "samah2",
@@ -1058,7 +1071,8 @@
    "video": "media/samah2.mp4",
    "poster": "media/th-samah2.jpg",
    "noteAr": "فيلم منتج على الأبيض · قطع على الإيقاع",
-   "clientAr": "السماح"
+   "clientAr": "السماح",
+   "full": "media/long/f/samah2.mp4"
   },
   {
    "id": "socks",
@@ -1071,7 +1085,8 @@
    "video": "media/socks.mp4",
    "poster": "media/th-socks.jpg",
    "noteAr": "ريل فتح علبة وتجربة منتج",
-   "clientAr": "السماح"
+   "clientAr": "السماح",
+   "full": "media/long/f/socks.mp4"
   },
   {
    "id": "led2",
@@ -1083,7 +1098,8 @@
    "note": "Interview episode · kinetic captions",
    "video": "media/led2.mp4",
    "poster": "media/th-led2.jpg",
-   "noteAr": "حلقة مقابلة · كابشن متحرك"
+   "noteAr": "حلقة مقابلة · كابشن متحرك",
+   "full": "media/long/f/led2.mp4"
   },
   {
    "id": "led3",
@@ -1095,7 +1111,8 @@
    "note": "Interview episode · word-by-word captions",
    "video": "media/led3.mp4",
    "poster": "media/th-led3.jpg",
-   "noteAr": "حلقة مقابلة · كابشن كلمة بكلمة"
+   "noteAr": "حلقة مقابلة · كابشن كلمة بكلمة",
+   "full": "media/long/f/led3.mp4"
   },
   {
    "id": "led4",
@@ -1107,7 +1124,8 @@
    "note": "Interview episode · bilingual captions",
    "video": "media/led4.mp4",
    "poster": "media/th-led4.jpg",
-   "noteAr": "حلقة مقابلة · كابشن بلغتين"
+   "noteAr": "حلقة مقابلة · كابشن بلغتين",
+   "full": "media/long/f/led4.mp4"
   },
   {
    "id": "tvc-eid",

@@ -1173,6 +1173,48 @@
    "full": "media/long/parkview-event.mp4"
   },
   {
+   "id": "ev-zayouna",
+   "title": "Zayouna Gate Launch",
+   "titleAr": "حفل إطلاق بوابة زيونة",
+   "client": "AMWAJ International",
+   "clientAr": "أمواج الدولية",
+   "cat": "events",
+   "orient": "h",
+   "note": "Event film · 1:16",
+   "noteAr": "فيلم فعالية · 1:16",
+   "video": "media/n-ev-zayouna.mp4",
+   "poster": "media/th-ev-zayouna.jpg",
+   "full": "media/long/ev-zayouna.mp4"
+  },
+  {
+   "id": "ev-brokers",
+   "title": "Brokers Night",
+   "titleAr": "أمسية الدلالين",
+   "client": "AMWAJ International",
+   "clientAr": "أمواج الدولية",
+   "cat": "events",
+   "orient": "h",
+   "note": "Event film · 1:08",
+   "noteAr": "فيلم فعالية · 1:08",
+   "video": "media/n-ev-brokers.mp4",
+   "poster": "media/th-ev-brokers.jpg",
+   "full": "media/long/ev-brokers.mp4"
+  },
+  {
+   "id": "ev-investor",
+   "title": "World Investor Day",
+   "titleAr": "يوم المستثمر العالمي",
+   "client": "Iraq Securities Commission",
+   "clientAr": "هيئة الأوراق المالية",
+   "cat": "events",
+   "orient": "h",
+   "note": "Conference film · 0:36",
+   "noteAr": "فيلم مؤتمر · 0:36",
+   "video": "media/n-ev-investor.mp4",
+   "poster": "media/th-ev-investor.jpg",
+   "full": "media/long/ev-investor.mp4"
+  },
+  {
    "id": "t964",
    "title": "T964 at the Data Center Expo",
    "titleAr": "T964 في معرض مراكز البيانات",
